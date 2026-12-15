@@ -1,0 +1,15 @@
+# VCS / Verdi simulation outputs
+simv
+simv.daidir/
+csrc/
+ucli.key
+vc_hdrs.h
+files.f
+pkg.f
+*.fsdb
+*.log
+novas*
+verdiLog/
+
+# Backup files
+*.bak
