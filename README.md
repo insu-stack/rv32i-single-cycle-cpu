@@ -16,17 +16,13 @@ PC, Instruction Memory, Control Unit, Register File, Imm Extend, ALU, Data Memor
 - 한 사이클에 명령어와 데이터를 모두 접근해야 해서 메모리를 둘로 나눠야 합니다.
 
 ## My Role
-개인 프로젝트로 CPU 설계, 타입별 검증, C 프로그램 실행 검증, 발표 자료 작성을 직접 수행했습니다.
+개인 프로젝트로 CPU 설계, 타입별 검증, C 프로그램 실행 검증을 직접 수행했습니다.
 
 ## Structure
 ```
 c-program/   C 프로그램 실행 검증 (rtl, tb, makefile)
 type-test/   명령어 타입별 검증 (rtl, tb, makefile)
-docs/        발표 자료 (PDF)
 ```
 
 ## Environment
 Synopsys VCS + Verdi (각 폴더에서 make 실행)
-
-## Docs
-발표 자료: docs/RV32I_Single_Cycle.pdf
